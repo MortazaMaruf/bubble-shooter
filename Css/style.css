@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+                         /* Css Bolier Plate Starts */
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+html,body{
+    height:100%;
+    width:100%;
+
+}
+                               /*  CSS Bolier Plate End */
+                               /* main Div Starts Now  */
+#main{
+    height:100%;
+    width:100%;
+    background-color:rgb(117, 151, 117);
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.panel{
+    width:80%;
+    height:80%;
+    background-color:white;
+    border-radius:10px;
+    overflow:hidden;
+  
+    
+
+
+}
+.panelTop{
+    padding:0px 10px;
+    height:80px;
+    background-color:rgb(71, 88, 71);
+    display:flex;
+    align-items:center;
+    color:white;
+    justify-content: space-around;
+    width: 100%;
+}
+.panelElem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.panelElem h2{
+    font-size:19px;
+    color:rgb(68, 148, 53);
+    font-weight:600;
+}
+.box{
+    padding:10px;
+    background-color:white;
+    border-radius: 5px;
+    color:#5e8f59;
+    font-weight:600;
+}
+#panelBottom{
+    height:calc(100%-80px);
+    width: 100%;
+   display: flex;
+   flex-wrap:wrap;
+   align-items: center;
+   justify-content: center;
+   
+}
+#panelBottom h1{
+    display: flex;
+    flex-direction: column;
+}
+.bubble{
+    height:30px;
+    width:30px;
+    background-color: #5e8f59;
+    border-radius:50%;
+    margin:8px;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bubble:hover{
+    cursor:pointer;
+    background-color:#4a6b46;
+}
+
